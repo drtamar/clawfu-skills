@@ -6,7 +6,7 @@
 
 > Like Neo downloading Kung Fu in The Matrix, ClawFu lets you instantly acquire expert marketing capabilities.
 
-**Stats**: 119 skills | 20 domains | 25+ expert methodologies | 50+ templates | 25 automation scripts
+**Stats**: 169 skills | 28 domains | 25+ expert methodologies | 50+ templates | 25 automation scripts
 
 **Brand Universe**: The Lobster Matrix
 - **Gammarus** (creator) = Morpheus - the guide who reveals the truth
@@ -84,22 +84,35 @@ MKTG_Skills/
 │   ├── positioning-guia-relaunch-2026.md  # Positioning strategy
 │   ├── skills-catalog-2026.md             # Full skills catalog
 │   └── sources-strategy.md                # Source acquisition
-├── skills/                 # The actual SKILL.md files (91 total)
-│   ├── strategy/           # 16 skills - Positioning, pricing, analysis
-│   ├── content/            # 18 skills - Copywriting, storytelling
+├── skills/                 # The actual SKILL.md files (169 total)
+│   ├── content/            # 23 skills - Copywriting, storytelling
+│   ├── strategy/           # 17 skills - Positioning, pricing, analysis
 │   ├── audio/              # 16 skills - Podcast, voice, sound design
-│   ├── video/              # 5 skills - AI video production
-│   ├── sales/              # 4 skills - Pitch, negotiation
+│   ├── automation/         # 10 skills - Workflow, Zapier, n8n
 │   ├── validation/         # 8 skills - Research, interviews
-│   ├── thinking/           # 3 skills - Decision frameworks
-│   ├── startup/            # 3 skills - Pitch decks, metrics
+│   ├── revops/             # 8 skills - Pipeline, forecast, pricing
+│   ├── seo-tools/          # 6 skills - Keywords, technical audit
+│   ├── sdr-automation/     # 6 skills - Lead enrichment, outreach
+│   ├── sales/              # 6 skills - Pitch, SPIN, negotiation
+│   ├── customer-success/   # 6 skills - Health score, churn, onboarding
+│   ├── video/              # 5 skills - AI video production
+│   ├── legal/              # 5 skills - Contract review, GDPR
+│   ├── hr-ops/             # 5 skills - Resume screener, onboarding
+│   ├── social/             # 5 skills - Community, listening, UGC
+│   ├── growth/             # 4 skills - PLG, loops, referral
+│   ├── crisis/             # 4 skills - Detector, response, post-mortem
+│   ├── analytics/          # 4 skills - A/B testing, cohort, funnel
+│   ├── branding/           # 4 skills - Brand voice, naming, strategy
+│   ├── meta/               # 4 skills - Orchestration, agent evaluation
+│   ├── thinking/           # 4 skills - Decision frameworks
+│   ├── startup/            # 3 skills - Pitch decks, lean canvas
 │   ├── product/            # 3 skills - Discovery, sprints
 │   ├── leadership/         # 3 skills - Management
-│   ├── funnels/            # 2 skills - Launch, sequences
-│   ├── growth/             # 2 skills - PLG, loops
-│   ├── branding/           # 1 skill - Brand strategy
-│   ├── acquisition/        # 1 skill - Google Ads
-│   └── meta/               # 1 skill - Orchestration
+│   ├── funnels/            # 3 skills - Launch, sequences
+│   ├── email-tools/        # 2 skills - Email sequences, newsletter
+│   ├── ai-design/          # 2 skills - Image-to-3D, design trends
+│   ├── acquisition/        # 2 skills - Ad spend, Google Ads
+│   └── devops/             # 1 skill - CI/CD pipeline
 ├── sources/                # Input documents for skill creation
 │   ├── books/              # 34 expert book summaries
 │   └── youtube/            # Video transcripts
